@@ -1,0 +1,15 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "mcp": {
+        "laravel-boost": {
+            "type": "local",
+            "enabled": true,
+            "command": [
+                "wsl.exe",
+                "/home/eranda/.config/herd-lite/bin/php",
+                "/var/www/geoneeds/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}

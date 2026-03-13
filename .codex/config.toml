@@ -1,0 +1,4 @@
+[mcp_servers.laravel-boost]
+command = "wsl.exe"
+args = ["/home/eranda/.config/herd-lite/bin/php", "/var/www/geoneeds/artisan", "boost:mcp"]
+cwd = "/var/www/geoneeds"
